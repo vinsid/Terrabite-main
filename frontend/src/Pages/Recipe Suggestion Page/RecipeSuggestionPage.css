@@ -1,0 +1,317 @@
+.recipeSuggestionPageContainer {
+    display: flex;
+    flex-direction: row; 
+    width: 100%;
+}
+
+.suggestedRecipesContainer {
+    width: 75%;
+}
+
+.SRCHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.SRCHeaderSearchBar {
+    flex: 1;
+    display: flex;
+    background-color: #515B2C; /* Match innerFilterContainer color */
+    border-radius: 10px; /* Rounded edges */
+    padding: 0; /* Remove padding for a tighter fit */
+    width: 66%; /* Set width to about 2/3 of the container */
+    height: 40px; /* Adjust height as needed */
+    align-items: center;
+}
+
+.SRCHeaderSearchBar input {
+    flex: 1; /* Make input fill available space */
+    border: none; /* Remove input border */
+    background-color: transparent; /* Match input background */
+    color: white; /* Change text color to white */
+    padding: 5px; /* Keep padding for usability */
+    border-radius: 10px; /* Match the border radius of the search bar */
+    width: 66%; /* Ensure input fills the search bar */
+    height: 66%; /* Make the input fill the height of the search bar */
+    font-family: inherit; /* Inherit font family from parent */
+    font-size: inherit; /* Inherit font size from parent */
+    font-weight: inherit; /* Inherit font weight from parent */
+}
+
+.SRCHeaderSearchBar input::placeholder {
+    color: white; /* Make placeholder text white */
+}
+
+
+
+
+
+
+.SRCHeaderPagination {
+    flex: 1;
+    display: flex;
+    justify-content: center; /* Center items */
+    align-items: center; /* Center items vertically */
+    margin-left: 75px;
+}
+
+.paginationBubble {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: none;
+    background-color: #e0e0e0;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin: 0 5px;  /* Add horizontal spacing */
+}
+
+.paginationBubble:hover {
+    background-color: #d0d0d0;
+    transform: scale(1.1);
+}
+
+.paginationBubble.active {
+    background-color: #00000021;
+    color: white;
+}
+
+.rightOnceButton,
+.rightMultipleButton,
+.leftOnceButton,
+.leftMultipleButton {
+    color: white;
+    background: none;          
+    border: none;              
+    cursor: pointer;          
+    padding: 5px;                
+    margin: 0 10px; /* Consistent margin */
+    display: inline-flex;      
+    justify-content: center;  
+    align-items: center;    
+    font-size: 22px;  
+    width: 12px;               
+    height: 12px;             
+    border-radius: 50%;       
+}
+
+.SRCSuggested {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px; /* Adjust this value to reduce the gap */
+    padding: 20px;
+    overflow-x: scroll;
+}
+
+
+.SRCFooter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.recipeFilteringContainer {
+    display: flex;
+    width: 25%;
+    background-color: #636E31;
+    border-radius: 22px;
+    justify-content: center;
+    align-items: center;
+}   
+
+.innerFilterContainer {
+    background-color: #515B2C;
+    width: 90%;
+    height: 95%;
+    border-radius: 22px;
+    padding: 10px;
+}
+
+.filterHeader {
+    font-size: 25px;    
+    text-align: center;
+}
+
+.dropdownButton{
+    background-color: transparent;
+    border: none;
+}
+
+
+.parentCategoryButton {
+    background: none !important;
+    background-color: transparent !important;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-right: 5px;
+    outline: none;
+    box-shadow: none;
+    font-size: 12px;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+}
+
+
+
+.subCategoryButton {
+    background: none !important;
+    background-color: transparent !important;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin-right: 5px;
+    outline: none;
+    box-shadow: none;
+    font-size: 18px;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    }
+
+
+
+.parentCategoryLabel {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 20px;
+    color: white;
+    margin-bottom: 5px;
+    margin-left: 5px;
+}
+
+
+.checkboxLabel {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    color: white;
+    margin-left: 5px; /* Optional for better spacing */
+}
+
+.arrow {
+    font-size: 10px; /* Adjust size as needed */
+    margin-right: 5px; /* Adjust spacing between arrow and text */
+}
+
+
+
+.parentCategoryContainer{
+    display: flex;
+    flex-direction: column; /* Stack parent categories vertically */
+    margin-bottom: 10px; /* Space between categories */    
+}
+
+.subCategoryContainer {
+    background-color: transparent !important; /* Fully transparent */
+    border: none;
+    padding: 5px;
+    margin-left: 8px;
+}
+
+.childCategoryContainer {
+    background-color: transparent !important; /* Fully transparent */
+    border: none;
+    padding: 1px;
+    margin-left: 24px;
+    font-size: 14px;;
+
+}
+
+.recipeCardContainer {
+    background-color: #515B2C;
+    width: 240px;
+    height: 290px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 20px;
+}
+
+.recipeCardContainer img {
+    height: 70%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.recipeTitleContainer {
+    text-align: center;
+    font-size: 17px;
+    padding: 8px;
+}
+
+.recipeTimeContainer {
+    font-size: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.cookTime,
+.prepTime {
+    padding: 6px;
+}
+
+.recipeButtonContainer {
+    font-size: 25px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+
+.SRCSuggested .recipeLink {
+    text-decoration: none; /* Remove underlines */
+    color: inherit; /* Inherit color from parent */
+  }
+
+  
+.suggestedRecipesContainer .recipeCardContainer .deleteButton {
+    display: none;
+}
+  
+  .deleteButton {
+    position: absolute;
+    top: 10px; /* Adjust to your preference */
+    right: 10px; /* Adjust to your preference */
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: #B35B5A;
+    background-color: white;
+    border-radius: 100%;
+    font-size: 20px; /* Adjust size */
+}
+
+.deleteButton:hover {
+    color: #793F3E; /* Optional hover effect */
+}
+
+.requestGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 columns */
+    gap: 16px; /* Adjust spacing between items */
+    padding: 0;
+    list-style: none; /* Remove default list styles */
+    margin: 0 auto;
+}
+
+.requestGrid li {
+    list-style: none; /* Remove bullet points */
+}
+
+.requestedRecipes {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto; /* Center the grid on the page */
+    }

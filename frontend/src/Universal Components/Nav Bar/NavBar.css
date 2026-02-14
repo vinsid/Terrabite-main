@@ -1,0 +1,45 @@
+.navBar {
+    background-color: #48601d;
+    height: 100vh;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+
+
+.navIcon {
+    font-size: 33px;
+
+}
+
+.navButton {
+    color: white;
+    font-size: 12px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    padding: 10px;
+    transition: background-color 0.3s ease; /* Smooth transition for the background */
+
+}
+
+.navButton:hover {
+    background-color: #7CBBC0;
+    cursor: pointer;
+}
+
+
+.firstIconContainer{
+    margin-bottom: 10px;
+    
+}
+
+.logoutButton{
+    background-color: rgba(0, 0, 0, 0.75);
+    cursor: pointer;
+}

@@ -1,0 +1,7 @@
+# Virtual environment
+backend/env/
+**/__pycache__/
+**/.DS_Store
+**/__pycache__/
+**/*.pyc
+backend/backend/settings.py
